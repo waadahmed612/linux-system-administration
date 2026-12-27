@@ -1,0 +1,7 @@
+Alice 150 5
+Bob 200 8
+Charlie 175 6
+Diana 300 10
+Eve 225 7
+Frank 180 5
+Grace 250 9

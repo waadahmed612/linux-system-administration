@@ -1,0 +1,6 @@
+John:Developer:50000:IT
+Sarah:Manager:75000:HR
+Mike:Analyst:60000:Finance
+Emma:Designer:55000:Marketing
+David:Engineer:65000:IT
+Lisa:Coordinator:48000:Operations

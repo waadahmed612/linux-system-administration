@@ -1,0 +1,9 @@
+[2024-10-20 10:15:32] INFO: System started successfully
+[2024-10-20 10:16:45] ERROR: Failed to connect to database
+[2024-10-20 10:17:12] WARNING: Memory usage above 80%
+[2024-10-20 10:18:23] ERROR: Database connection timeout
+[2024-10-20 10:19:01] INFO: Backup process initiated
+[2024-10-20 10:20:15] ERROR: Failed to connect to database
+[2024-10-20 10:21:33] ERROR: Disk space critical
+[2024-10-20 10:22:44] WARNING: High CPU usage detected
+[2024-10-20 10:23:56] ERROR: Database connection timeout
