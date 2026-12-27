@@ -1,5 +1,4 @@
-#!/bin/bash
-# Simple system monitoring script
+
 LOG_FILE="/tmp/monitor.log"
 
 echo "=== System Monitor Report ===" >> "$LOG_FILE"
