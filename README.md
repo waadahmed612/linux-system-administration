@@ -1,14 +1,32 @@
-# Linux System Administration Projects
+# 🐧 Linux System Administration
 
-مجموعة من المشاريع العملية والسكريبتات المنظمة التي تغطي أساسيات إدارة أنظمة **Linux** و **Bash** و **Networking** و **Git**.
+Hands-on Linux projects focused on system administration, automation, monitoring, and troubleshooting.
 
-## Projects
-- **`01-system-monitoring-cron/`** — سكريبت مراقبة استخدام الـ Disk والـ Memory مع جدول Crontab للأتمتة.
-- **`02-log-analysis-pipeline/`** — سكريبت لتحليل ملفات الـ Logs واستخراج رسائل الأخطاء باستخدام `grep`, `sed`, `tr`, `sort`, `uniq`.
-- **`03-text-processing-labs/`** — ملفات بيانات تطبيقية لأوامر معالجة النصوص (`cut`, `sed`, `awk`).
-- **`04-linux-admin-cheatsheet/`** — مرجع سريع لأهم أوامر إدارة المستخدمين، الصلاحيات، الخدمات، الشبكات، والجدار الناري.
+## 🚀 Projects
 
-## Tools Used
-- Ubuntu Linux / RHEL (VMware)
-- Bash Shell Scripting
+- **System Monitoring & Cron:** Bash script for monitoring disk and memory usage with automated Cron Jobs.
+- **Log Analysis Pipeline:** Analyzing system logs and extracting errors using Linux commands.
+- **Text Processing Labs:** Practical exercises using `awk`, `sed`, and `cut`.
+- **Linux Admin Cheatsheet:** Quick reference for users, permissions, services, networking, and firewall commands.
+
+## 🛠️ Tools & Technologies
+
+- Ubuntu Linux / RHEL
+- Bash Scripting
+- Cron Jobs
 - Git & GitHub
+- VMware
+
+## 🎯 Focus Areas
+
+Linux Administration • Automation • System Monitoring • Troubleshooting • Cloud Infrastructure
+
+## 👩‍💻 About
+
+Communication Engineering Graduate interested in Cloud Engineering, Linux, Networking, and DevOps.
+
+Currently developing practical skills in AWS, Linux, Docker, Kubernetes, and Terraform.
+
+---
+
+⭐ Always learning and building!
